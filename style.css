@@ -1,0 +1,108 @@
+:root {
+  --wid: 20rem;
+  --hei: 9rem;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: arial;
+}
+html {
+  scroll-behavior: smooth;
+  font-size: 62.5%;
+}
+body {
+  width: 100vw;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: grey;
+}
+section {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  width: 70%;
+  height: 70rem;
+  border: 0.3rem solid white;
+  border-radius: 1rem;
+  box-shadow: 0rem 1rem 0.8rem #00000075;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+.box {
+  width: 100%;
+  height: 85%;
+  background: black;
+  border-radius: 1rem;
+  box-shadow: 0rem 0rem 1.2rem #00000049;
+  border: .3rem solid crimson;
+  background-position: center center;
+  background-size:cover;
+}
+.btn-box {
+  width: 100%;
+  height: 15%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.sbox {
+  width: var(--wid);
+  height: var(--hei);
+  align-content: center;
+  background: #a9a9a9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 1rem;
+  box-shadow: 0rem 0rem 1.2rem #00000049;
+}
+
+label {
+  width: var(--wid);
+  height: var(--hei);
+  text-align: center;
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  box-shadow: 0rem 0.5rem 0.8rem #00000049;
+  align-content: center;
+}
+label:active {
+  cursor: grabbing;
+  box-shadow: 0rem -0.5rem 0.8rem #00000049;
+}
+
+label input {
+  width: var(--wid);
+  height: var(--hei);
+  display: none;
+}
+
+input{
+    cursor: pointer;
+}
+input:active{
+    cursor: grabbing;
+}
+
+label,
+p {
+  font-size: 1.8rem;
+  text-align: center;
+}
+span{
+    font-size: 1.5rem;
+}
